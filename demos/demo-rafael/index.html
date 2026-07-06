@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>Rafael Ferreira | Personal Trainer</title>
+<meta name="description" content="Emagreça de vez com acompanhamento profissional de personal trainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+
+<header class="hero">
+  <div class="hero-top">
+    <span class="brand-mark">● ON</span>
+    <span class="cref-badge">CREF 123456-G/SP</span>
+  </div>
+
+  <div class="avatar-frame">
+    <div class="avatar-ring pulse"></div>
+    <div class="avatar-photo">
+      <span class="avatar-initials">RF</span>
+    </div>
+  </div>
+
+  <h1 class="hero-name">RAFAEL <span>FERREIRA</span></h1>
+  
+  <div class="hero-specialties">
+    <span class="pill pill-accent">🔥 Emagrecimento</span>
+    <span class="pill">💪 Definição</span>
+    <span class="pill">⚡ Saúde</span>
+  </div>
+
+  <p class="hero-phrase">Emagrecer de vez é possível. <strong>Vamos juntos?</strong></p>
+</header>
+
+<div class="pulse-divider reveal">
+  <svg viewBox="0 0 400 44" preserveAspectRatio="none">
+    <path d="M0,22 L120,22 L138,6 L152,38 L168,14 L182,22 L400,22" stroke="var(--primary)"></path>
+  </svg>
+</div>
+
+<section id="contato" class="wrap">
+  <span class="eyebrow">Fale comigo</span>
+  <h2 class="section-title reveal">VAMOS <span>EMAGRECER</span><br>JUNTOS?</h2>
+  <p class="section-sub reveal">Atendimento personalizado, plano sob medida e suporte direto no WhatsApp.</p>
+
+  <a href="https://wa.me/5511988887777?text=Oi%20Rafael!" class="cta-whatsapp reveal" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2Z"/></svg>
+    <span>Quero Emagrecer Agora</span>
+  </a>
+  <p class="cta-note reveal">Resposta em poucas horas • sem compromisso</p>
+
+  <div class="social-grid reveal">
+    <a class="social-card instagram" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+      <span>Instagram</span>
+    </a>
+    <a class="social-card tiktok" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3v10.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 3c.4 2.2 2 3.9 4.2 4.2"/></svg>
+      <span>TikTok</span>
+    </a>
+    <a class="social-card email" href="mailto:contato@rafa.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+      <span>E-mail</span>
+    </a>
+  </div>
+</section>
+
+<div class="pulse-divider reveal">
+  <svg viewBox="0 0 400 44" preserveAspectRatio="none">
+    <path d="M0,22 L120,22 L138,6 L152,38 L168,14 L182,22 L400,22" stroke="var(--primary)"></path>
+  </svg>
+</div>
+
+<section id="dicas" class="wrap">
+  <span class="eyebrow">Conteúdo</span>
+  <h2 class="section-title reveal">DICAS PARA<br><span>EMAGRECER</span></h2>
+  <p class="section-sub reveal">Estratégias práticas pra você mudar de vez.</p>
+
+  <div class="tips-scroller reveal" id="tipsScroller"></div>
+  <div class="dots" id="tipsDots"></div>
+</section>
+
+<div class="pulse-divider reveal">
+  <svg viewBox="0 0 400 44" preserveAspectRatio="none">
+    <path d="M0,22 L120,22 L138,6 L152,38 L168,14 L182,22 L400,22" stroke="var(--primary)"></path>
+  </svg>
+</div>
+
+<section id="galeria" class="wrap">
+  <span class="eyebrow">Galeria</span>
+  <h2 class="section-title reveal">RESULTADOS <span>REAIS</span></h2>
+  <p class="section-sub reveal">Antes e depois de quem confiou no método.</p>
+
+  <div class="gallery-filters reveal" id="galleryFilters">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="cardio">Cardio</button>
+    <button class="filter-btn" data-filter="dieta">Dieta</button>
+  </div>
+
+  <div class="gallery-grid reveal" id="galleryGrid"></div>
+</section>
+
+<div class="pulse-divider reveal">
+  <svg viewBox="0 0 400 44" preserveAspectRatio="none">
+    <path d="M0,22 L120,22 L138,6 L152,38 L168,14 L182,22 L400,22" stroke="var(--primary)"></path>
+  </svg>
+</div>
+
+<section id="depoimentos" class="wrap">
+  <span class="eyebrow">Resultados</span>
+  <h2 class="section-title reveal">QUEM CONFIU,<br><span>EMAGRECEU</span></h2>
+  <p class="section-sub reveal">Histórias reais de quem mudou de vida.</p>
+
+  <div class="testimonial-card reveal">
+    <span class="quote-icon">"</span>
+    <div class="stars">★★★★★</div>
+    <p class="testimonial-text">"Em 5 meses perdi 14kg e nunca mais engordei. O Rafael me ensinou a comer de tudo, sem restrição maluca. Mudou minha relação com a comida."</p>
+    <div class="testimonial-author">
+      <div class="author-avatar">JM</div>
+      <div>
+        <div class="author-name">Juliana Martins</div>
+        <div class="author-result">↓ Perdeu 14kg em 5 meses</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testimonial-card reveal">
+    <span class="quote-icon">"</span>
+    <div class="stars">★★★★★</div>
+    <p class="testimonial-text">"Depois dos 40, emagrecer parecia impossível. Com o acompanhamento, perdi 10kg e minha disposição voltou. Vale cada centavo!"</p>
+    <div class="testimonial-author">
+      <div class="author-avatar">RP</div>
+      <div>
+        <div class="author-name">Roberto Pereira</div>
+        <div class="author-result">↓ Perdeu 10kg aos 42 anos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-name">RAFAEL FERREIRA</div>
+  <div class="footer-cref">CREF 123456-G/SP • Personal Trainer</div>
+  <div class="footer-socials">
+    <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2Z"/></svg></a>
+    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+    <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3v10.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 3c.4 2.2 2 3.9 4.2 4.2"/></svg></a>
+  </div>
+  <div class="footer-copy">© 2026 Rafael Ferreira. Todos os direitos reservados.</div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <a href="https://wa.me/5511988887777" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2Z"/></svg>
+    <span>Falar no WhatsApp</span>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
